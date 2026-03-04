@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>THANH XUÂN VƯỜN TRƯỜNG</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="loader">
+<div class="spinner"></div>
+<p>Đang tải trang...</p>
+</div>
+
+<div id="progress"></div>
+
+<nav class="navbar">
+<div class="logo">🌸 Xuân</div>
+<button onclick="toggleDark()">🌙</button>
+</nav>
+
+<header class="hero">
+<div class="hero-box"></div>
+<h1>THANH XUÂN VƯỜN TRƯỜNG</h1>
+<p>Thanh xuân có thể qua đi, nhưng ân tình còn ở lại - Giữ lại nơi đây những điều đẹp nhất của tuổi trẻ - Đi qua bao mùa nắng, vẫn nhớ một mái trường</p>
+ </div>
+</header>
+
+<section class="content">
+
+<p>
+- Có một hành trình tuổi trẻ mà mỗi bước đi đều in dấu bàn tay nâng đỡ dịu dàng - đó là ba năm cấp ba bên thầy cô. Con vẫn nhớ ánh mắt ấm áp của thầy cô trong ngày đầu tiên, đã xua tan bao bỡ ngỡ, lo âu. Những bài giảng không chỉ là tri thức, mà còn là những bài học về lẽ sống, về tình người được gửi gắm qua từng trang sách.
+</p>
+
+<p>
+- Thầy cô ơi, chúng con lớn lên từ những hy sinh thầm lặng: những đêm thức trắng soạn giáo án, những buổi chiều ở lại giảng bài cho học trò. Thầy cô đã dạy chúng con biết ước mơ, biết khát khao, và hơn cả, biết yêu thương bằng cả trái tim. Ngọn lửa nhiệt huyết thầy cô thắp lên sẽ mãi soi sáng những chặng đường đời chúng con.
+</p>
+
+<p>
+- Ba năm qua đi, chúng con trưởng thành từ những yêu thương thầy cô dành trọn. Những bài học hôm nay sẽ theo chúng con suốt hành trình phía trước, như hành trang quý giá nhất. Xin cảm ơn thầy cô đã cho chúng con đôi cánh để bay xa, và quan trọng hơn, đã dạy chúng con biết cách trở về với một trái tim đầy ắp ân tình..
+</p>
+
+
+<div class="gallery">
+<img src="TRƯỜNG01.jpg.jfif">
+<img src="trường02.jpg.jfif">
+<img src="trường03.jpg.jfif">
+</div>
+
+<div class="video-wrapper">
+<iframe src="trường04.mp4" allowfullscreen></iframe>
+</div>
+
+</section>
+
+<section class="comment-section">
+<h2>Bình luận</h2>
+
+<div class="comment-form">
+<input id="name" placeholder="Tên">
+<textarea id="text" placeholder="Viết bình luận"></textarea>
+<button onclick="addComment()">Gửi</button>
+</div>
+
+<div id="list"></div>
+</section>
+
+<button id="topBtn" onclick="topPage()">↑</button>
+
+<script src="script.js"></script>
+
+</body>
+</html>
